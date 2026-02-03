@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<!-- saved from url=(0049)file:///C:/Users/Admin/Desktop/nishaa.html/p.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Site - Online Courses</title>
+    <link href="./My E-Commerce Site - Online Courses_files/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./My E-Commerce Site - Online Courses_files/all.min.css">
+    <style>
+        body { background-color: white; }
+        .navbar { background: linear-gradient(90deg,black, black); box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .navbar-brand { font-weight: bold; font-size: 1.5rem; }
+        .navbar-nav .nav-link { font-weight: 500; transition: color 0.3s; }
+        .navbar-nav .nav-link:hover { color: aqua!important; }
+        .product-card { transition: transform 0.2s; }
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .rating { color: #ffc107; }
+        #cart { z-index: 1050; }
+        footer { background-color: #343a40; color: white; padding: 1rem 0; text-align: center; margin-top: 2rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#"><i class="fas fa-graduation-cap me-2"></i>Tech Courses Store</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#">Courses</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#">AI &amp; ML</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#">Web Development</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#">Cloud &amp; DevOps</a></li>
+                            <li><a class="dropdown-item" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#">Security &amp; Blockchain</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#">Contact</a>
+                    </li>
+                </ul>
+                <form class="d-flex me-3" id="searchForm">
+                    <input class="form-control me-2" type="search" id="searchInput" placeholder="Search courses..." aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit"><i class="fas fa-search"></i></button>
+                </form>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <button class="btn btn-outline-light" onclick="toggleCart()">
+                            <i class="fas fa-shopping-cart"></i> Cart (<span id="cart-count">1</span>)
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Rest of the body remains the same as before -->
+    <div class="container my-4">
+        <h2 class="text-center mb-4" style="color: black">Explore Our Online Courses</h2>
+        <div class="row" id="products"><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Artificial Intelligence Course</h5>
+                            <p class="card-text">Master AI fundamentals, neural networks, and real-world applications.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.8)
+                            </div>
+                            <p class="card-text fw-bold">$299.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-1" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(1)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Machine Learning Course</h5>
+                            <p class="card-text">Learn algorithms, data modeling, and predictive analytics.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.7)
+                            </div>
+                            <p class="card-text fw-bold">$249.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-2" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(2)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Data Science Course</h5>
+                            <p class="card-text">Dive into data analysis, visualization, and Python/R tools.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.6)
+                            </div>
+                            <p class="card-text fw-bold">$199.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-3" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(3)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Cybersecurity Course</h5>
+                            <p class="card-text">Protect systems with ethical hacking, encryption, and threat analysis.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.9)
+                            </div>
+                            <p class="card-text fw-bold">$349.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-4" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(4)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Cloud Computing (AWS/Azure) Course</h5>
+                            <p class="card-text">Build scalable apps on AWS and Azure platforms.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)
+                            </div>
+                            <p class="card-text fw-bold">$399.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-5" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(5)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Full-Stack Web Development Course</h5>
+                            <p class="card-text">From front-end (HTML/CSS/JS) to back-end (Node.js) mastery.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.4)
+                            </div>
+                            <p class="card-text fw-bold">$179.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-6" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(6)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">DevOps Course</h5>
+                            <p class="card-text">Automate deployments with CI/CD, Docker, and Kubernetes.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.7)
+                            </div>
+                            <p class="card-text fw-bold">$279.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-7" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(7)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Blockchain Course</h5>
+                            <p class="card-text">Understand crypto, smart contracts, and decentralized apps.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.3)
+                            </div>
+                            <p class="card-text fw-bold">$229.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-8" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(8)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div><div class="col-md-4 mb-4">
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Software Development Course</h5>
+                            <p class="card-text">Core programming, agile methods, and project management.</p>
+                            <div class="rating mb-2">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (4.5)
+                            </div>
+                            <p class="card-text fw-bold">$149.99</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-9" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(9)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div></div>
+    </div>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartLabel">
+        <div class="offcanvas-header">
+            <h5 id="cartLabel"><i class="fas fa-shopping-cart"></i> Shopping Cart</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="cart-items"><div class="d-flex justify-content-between align-items-center mb-2">
+                    <span>Artificial Intelligence Course (x1) - $299.99</span>
+                    <button class="btn btn-sm btn-outline-danger" onclick="removeFromCart(0)">Remove</button>
+                </div></div>
+            <hr>
+            <div class="d-flex justify-content-between">
+                <strong>Subtotal:</strong> $<span id="subtotal">299.99</span>
+            </div>
+            <div class="d-flex justify-content-between">
+                <strong>Tax (8%):</strong> $<span id="tax">24.00</span>
+            </div>
+            <div class="d-flex justify-content-between">
+                <strong>Total:</strong> $<span id="total">323.99</span>
+            </div>
+            <div class="mt-3">
+                <button class="btn btn-secondary me-2" onclick="clearCart()">Clear Cart</button>
+                <button class="btn btn-primary" onclick="checkout()">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 Tech Courses Store. All rights reserved. | <a href="file:///C:/Users/Admin/Desktop/nishaa.html/p.html#" class="text-light">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <script src="./My E-Commerce Site - Online Courses_files/bootstrap.bundle.min.js.download"></script>
+    <script>
+        const products = [
+            { id: 1, name: 'Artificial Intelligence Course', price: 299.99, image: 'https://via.placeholder.com/300x200?text=AI+Course', description: 'Master AI fundamentals, neural networks, and real-world applications.', rating: 4.8 },
+            { id: 2, name: 'Machine Learning Course', price: 249.99, image: 'https://via.placeholder.com/300x200?text=ML+Course', description: 'Learn algorithms, data modeling, and predictive analytics.', rating: 4.7 },
+            { id: 3, name: 'Data Science Course', price: 199.99, image: 'https://via.placeholder.com/300x200?text=Data+Science+Course', description: 'Dive into data analysis, visualization, and Python/R tools.', rating: 4.6 },
+            { id: 4, name: 'Cybersecurity Course', price: 349.99, image: 'https://via.placeholder.com/300x200?text=Cybersecurity+Course', description: 'Protect systems with ethical hacking, encryption, and threat analysis.', rating: 4.9 },
+            { id: 5, name: 'Cloud Computing (AWS/Azure) Course', price: 399.99, image: 'https://via.placeholder.com/300x200?text=Cloud+Computing+Course', description: 'Build scalable apps on AWS and Azure platforms.', rating: 4.5 },
+            { id: 6, name: 'Full-Stack Web Development Course', price: 179.99, image: 'https://via.placeholder.com/300x200?text=Full-Stack+Web+Dev+Course', description: 'From front-end (HTML/CSS/JS) to back-end (Node.js) mastery.', rating: 4.4 },
+            { id: 7, name: 'DevOps Course', price: 279.99, image: 'https://via.placeholder.com/300x200?text=DevOps+Course', description: 'Automate deployments with CI/CD, Docker, and Kubernetes.', rating: 4.7 },
+            { id: 8, name: 'Blockchain Course', price: 229.99, image: 'https://via.placeholder.com/300x200?text=Blockchain+Course', description: 'Understand crypto, smart contracts, and decentralized apps.', rating: 4.3 },
+            { id: 9, name: 'Software Development Course', price: 149.99, image: 'https://via.placeholder.com/300x200?text=Software+Dev+Course', description: 'Core programming, agile methods, and project management.', rating: 4.5 }
+        ];
+        
+        let cart = JSON.parse(localStorage.getItem('cart')) || [];
+        
+        function loadProducts(filteredProducts = products) {
+            const container = document.getElementById('products');
+            container.innerHTML = '';
+            if (filteredProducts.length === 0) {
+                container.innerHTML = '<div class="col-12 text-center"><p>No courses found matching your search.</p></div>';
+                return;
+            }
+            filteredProducts.forEach(product => {
+                const col = document.createElement('div');
+                col.className = 'col-md-4 mb-4';
+                col.innerHTML = `
+                    <div class="card product-card h-100">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">${product.name}</h5>
+                            <p class="card-text">${product.description}</p>
+                            <div class="rating mb-2">
+                                ${'<i class="fas fa-star"></i>'.repeat(Math.floor(product.rating))}${product.rating % 1 ? '<i class="fas fa-star-half-alt"></i>' : ''} (${product.rating})
+                            </div>
+                            <p class="card-text fw-bold">$${product.price.toFixed(2)}</p>
+                            <div class="mt-auto">
+                                <div class="input-group mb-2">
+                                    <span class="input-group-text">Qty</span>
+                                    <input type="number" class="form-control" id="qty-${product.id}" min="1" value="1">
+                                </div>
+                                <button class="btn btn-success w-100" onclick="addToCart(${product.id})">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(col);
+            });
+        }
+        
+        function addToCart(id) {
+            const qtyInput = document.getElementById(`qty-${id}`);
+            const qty = parseInt(qtyInput.value);
+            if (qty < 1) return alert('Quantity must be at least 1.');
+            
+            const product = products.find(p => p.id === id);
+            const existing = cart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += qty;
+            } else {
+                cart.push({ ...product, qty });
+            }
+            saveCart();
+            updateCart();
+            alert(`${product.name} added to cart!`);
+        }
+        
+        function updateCart() {
+            const container = document.getElementById('cart-items');
+            container.innerHTML = '';
+            let subtotal = 0;
+            cart.forEach((item, index) => {
+                subtotal += item.price * item.qty;
+                const div = document.createElement('div');
+                div.className = 'd-flex justify-content-between align-items-center mb-2';
+                div.innerHTML = `
+                    <span>${item.name} (x${item.qty}) - $${(item.price * item.qty).toFixed(2)}</span>
+                    <button class="btn btn-sm btn-outline-danger" onclick="removeFromCart(${index})">Remove</button>
+                `;
+                container.appendChild(div);
+            });
+            const tax = subtotal * 0.08;
+            const total = subtotal + tax;
+            document.getElementById('subtotal').textContent = subtotal.toFixed(2);
+            document.getElementById('tax').textContent = tax.toFixed(2);
+            document.getElementById('total').textContent = total.toFixed(2);
+            document.getElementById('cart-count').textContent = cart.reduce((sum, item) => sum + item.qty, 0);
+        }
+        
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            saveCart();
+            updateCart();
+        }
+        
+        function clearCart() {
+            cart = [];
+            saveCart();
+            updateCart();
+        }
+        
+        function toggleCart() {
+            const cartOffcanvas = new bootstrap.Offcanvas(document.getElementById('cartOffcanvas'));
+            cartOffcanvas.show();
+        }
+        
+        function checkout() {
+            const total = document.getElementById('total').textContent;
+            alert(`Checkout Summary:\nTotal: $${total}\nItems: ${cart.length}\n\nIntegrate with Stripe for real payments.`);
+            clearCart();
+            bootstrap.Offcanvas.getInstance(document.getElementById('cartOffcanvas')).hide();
+        }
+        
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+        
+        // Search functionality
+        document.getElementById('searchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const filtered = products.filter(product =>
+                product.name.toLowerCase().includes(query) || product.description.toLowerCase().includes(query)
+            );
+            loadProducts(filtered);
+        });
+        
+        // Optional: Real-time search (uncomment to enable)
+        // document.getElementById('searchInput').addEventListener('input', function() {
+        //     const query = this.value.toLowerCase();
+        //     const filtered = products.filter(product =>
+        //         product.name.toLowerCase().includes(query) || product.description.toLowerCase().includes(query)
+        //     );
+        //     loadProducts(filtered);
+        // });
+        
+        loadProducts();
+        updateCart();
+    </script>
+
+</body></html>
